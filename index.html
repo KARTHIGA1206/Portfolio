@@ -4,15 +4,139 @@
     <meta charset="UTF-8">
     <title>Karthiga K | AI & ML Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+
+    <!-- ===== INLINE CSS ===== -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(120deg, #0f172a, #1e3a8a);
+            color: white;
+            padding: 90px 20px;
+        }
+
+        .hero-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+        }
+
+        .hero-center {
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 44px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content h3 {
+            font-size: 18px;
+            font-weight: 500;
+            color: #bae6fd;
+        }
+
+        .hero-content p {
+            font-size: 15px;
+            margin-top: 6px;
+            opacity: 0.9;
+        }
+
+        .hero-buttons {
+            margin-top: 28px;
+        }
+
+        .hero-buttons a {
+            display: inline-block;
+            text-decoration: none;
+            padding: 11px 24px;
+            border-radius: 6px;
+            font-weight: 600;
+            margin: 0 6px;
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        .hero-buttons a.outline {
+            background: transparent;
+            border: 2px solid #38bdf8;
+            color: #38bdf8;
+        }
+
+        /* ===== SECTIONS ===== */
+        .section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+        }
+
+        .section h2 {
+            color: #1e3a8a;
+            margin-bottom: 14px;
+            border-left: 5px solid #38bdf8;
+            padding-left: 12px;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            padding: 8px 16px;
+            border-radius: 20px;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Links */
+        .links li {
+            list-style: none;
+            margin-bottom: 10px;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #2563eb;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: #0f172a;
+            color: white;
+            padding: 18px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+    </style>
 </head>
+
 <body>
 
-<!-- ===== HEADER ===== -->
 <header class="hero">
     <div class="hero-container hero-center">
-
-        <!-- Content only -->
         <div class="hero-content">
             <h1>Karthiga K</h1>
             <h3>B.Tech – Artificial Intelligence & Machine Learning</h3>
@@ -23,7 +147,6 @@
                 <a href="#profiles" class="outline">View Profiles</a>
             </div>
         </div>
-
     </div>
 </header>
 
@@ -93,3 +216,4 @@
 
 </body>
 </html>
+
